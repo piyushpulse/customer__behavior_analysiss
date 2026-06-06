@@ -68,3 +68,6 @@ Introduce loyalty rewards for repeat customers.
 Optimize discount strategies to maintain profitability.
 Highlight best-selling and top-rated products.
 Use targeted marketing for high-value customer segments.
+
+<img width="1308" height="732" alt="Screenshot 2026-06-05 232747" src="https://github.com/user-attachments/assets/c7fbf3e9-dee7-4cdf-965b-c1daebe003f1" />
+
